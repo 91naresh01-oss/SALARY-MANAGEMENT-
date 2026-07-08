@@ -1,0 +1,6 @@
+{
+  "name": "Salary Ledger",
+  "description": "A clean, mobile-first salary income and expense tracking notebook with detailed reporting and data backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
